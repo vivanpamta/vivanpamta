@@ -71,7 +71,7 @@ Chandigarh University
 
 ### 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=vivanpamta&show_icons=true&theme=transparent)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=vivanpamta&show_icons=true&theme=transparent&hide_rank=true&hide=stars,prs,issues,contribs)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=vivanpamta&layout=compact&theme=transparent)
 
