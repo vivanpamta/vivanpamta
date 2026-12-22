@@ -1,87 +1,30 @@
 # Hi, I'm Vivan Pamta 👋
 
-### CSE (AI & ML) Student | Aspiring Software Engineer
+🎓 CSE (AI & ML) Student | Aspiring Software Engineer
 
-I'm a Computer Science Engineering student specializing in Artificial Intelligence and Machine Learning, interested in building practical software applications and intelligent systems.
+Interested in building practical applications using AI, Machine Learning, and Full-Stack Development.
 
-I enjoy exploring new technologies, solving problems, and turning ideas into working projects.
+### Tech Stack
+Python · JavaScript · React · FastAPI · SQL · Scikit-learn
 
----
-
-### 💻 Tech Stack
-
-**Languages**
-- Python
-- JavaScript
-- SQL
-
-**Frontend**
-- React.js
-- HTML
-- CSS
-- Tailwind CSS
-
-**Backend**
-- FastAPI
-- REST APIs
-- SQLAlchemy
-
-**AI / Machine Learning**
-- Machine Learning
-- Scikit-learn
-- Pandas
-- NumPy
-- Google Gemini API
-
-**Databases & Tools**
-- PostgreSQL
-- SQLite
-- Git & GitHub
-- VS Code
-
----
-
-### 🚀 Featured Projects
+### Featured Projects
 
 **1. CareerPilot AI**
 
-An AI-powered career development platform designed to help students with resume analysis, job matching, skill-gap analysis, career roadmaps, and mock interviews.
+AI-powered career guidance platform.
 
-Tech: React, FastAPI, PostgreSQL, Python, Google Gemini API.
-
-[View Repository](https://github.com/vivanpamta/CareerPilot-AI)
+- Live: https://career-pilot-ai-blond-one.vercel.app/
+- GitHub: https://github.com/vivanpamta/CareerPilot-AI
 
 **2. MaintenaAI**
 
-An AI-powered predictive maintenance application that uses machine learning to predict potential machine failures based on operational data.
+Machine learning-based predictive maintenance system.
 
-Tech: Python, Scikit-learn, FastAPI, React, SQLite, PostgreSQL.
+- Live: https://maintenaai.vercel.app/
+- GitHub: https://github.com/vivanpamta/MaintenaAI
 
-[View Repository](https://github.com/vivanpamta/MaintenaAI)
+### Connect
+- GitHub: https://github.com/vivanpamta
+- LinkedIn: https://www.linkedin.com/in/vivanpamta/
 
----
-
-### 🎓 Education
-
-Bachelor of Engineering – Computer Science and Engineering (AI & ML)
-
-Chandigarh University
-
----
-
-### 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=vivanpamta&show_icons=true&theme=transparent&hide_rank=true&hide=stars,prs,issues,contribs)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=vivanpamta&layout=compact&theme=transparent)
-
----
-
-### 🤝 Connect With Me
-
-- GitHub: [@vivanpamta](https://github.com/vivanpamta)
-- LinkedIn: [Vivan Pamta](https://www.linkedin.com/in/vivanpamta/)
-
----
-
-⭐ *Always learning, building, and improving.*
+*Always learning. Always building.*
